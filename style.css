@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-image: url(./images/bg-pattern-top-desktop.svg), url(./images/bg-pattern-bottom-desktop.svg);
+    background-position: top left, bottom right;
+    background-repeat: no-repeat;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    height: 80vh;
+    width: 73%;
+    /* border: 2px solid green; */
+}
+
+.top-section{
+    display: flex;
+    justify-content: space-between;
+    /* border: 3px solid red; */
+}
+
+.intro {
+    width: 23.5rem;
+    /* border: 2px solid blue; */
+}
+.intro h1 {
+    font-weight: 700;
+    font-size: 3rem;
+    color: hsl(300, 43%, 22%);
+    padding-bottom: 2rem;
+}
+.intro p {
+    line-height: 1.5rem;
+    color: hsl(303, 10%, 53%);
+    Font-size: 1rem;
+    font-weight: 500;
+}
+
+.rating {
+   /* border: 2px solid orange; */
+   padding-top: 2rem ;
+    
+}
+
+.star {
+    display: flex;
+    flex-direction: row;
+    /* border: 2px solid blue; */
+    padding: 15px 20px 15px 30px ;
+    gap: 6px;
+    background-color: hsl(300, 24%, 96%);
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+   
+}
+.star:nth-child(1) { 
+    margin-left: 0px; 
+    margin-right: 4.5rem;
+}
+.star:nth-child(2) { 
+    margin-left: 4rem; 
+    margin-right: 1.5rem; 
+}
+.star:nth-child(3) { 
+    margin-left: 8rem; 
+    
+}
+
+
+.star div {
+   padding-left: 2rem;
+   color: hsl(300, 43%, 22%);
+   font-weight: 700;
+   font-size: 1rem;
+}
+
+.lower-section {
+    display: flex;
+    flex-direction: row;
+    /* border: 2px solid green; */
+    gap: 2.4rem;
+    margin-top: 4rem;
+    margin-bottom: 3rem;
+}
+
+.lower-section .testimonal{
+    width: 20rem;
+    height: 15rem;
+    border-radius: 0.8rem;
+    background-color: hsl(300, 43%, 22%);
+    padding: 2rem;
+
+}
+.testimonal:nth-child(1) { 
+   margin-top: 0;
+}
+.testimonal:nth-child(2) { 
+    margin-top: 1.1rem; 
+}
+.testimonal:nth-child(3) { 
+   margin-top: 2.1rem;
+    
+}
+
+.lower-section .testimonal p {
+    color:  hsl(0, 0%, 100%);
+}
+
+.lower-section .user {
+    display: flex;
+    flex-direction: row;
+    /* border: 2px solid red; */
+    gap: 1.5rem;
+    padding-bottom: 2rem;
+    
+} 
+.lower-section .user  h4 {
+    color: hsl(0, 0%, 100%);
+    font-weight: 400;
+}
+.lower-section .user p {
+    color: hsl(333, 80%, 67%);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.lower-section .user img {
+    border-radius: 50%;
+    width: 2.5rem;
+    height: 2.5rem;
+}
